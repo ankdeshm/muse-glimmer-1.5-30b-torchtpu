@@ -1,0 +1,79 @@
+{
+  "label": "vllm_bf16_8x_tp2_512k_fp8kv:pc_isl8k_p6144_hr100_c64",
+  "engine": "vllm-torchtpu",
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "num_chips": 8,
+  "api_mode": "completions",
+  "input_tokens_target": 8192,
+  "input_tokens_actual_mean": 8198.9,
+  "output_tokens_target": 256,
+  "output_tokens_actual_mean": 256,
+  "prefix_tokens": 6144,
+  "prefix_ratio": 0.75,
+  "hit_request_rate": 1.0,
+  "num_prefix_groups": 1,
+  "ignore_eos": true,
+  "concurrency": 64,
+  "num_requests": 128,
+  "completed_requests": 128,
+  "failed_requests": 0,
+  "wall_time_s": 8.798,
+  "req_per_s": 14.549,
+  "input_tok_s": 119287.53,
+  "output_tok_s": 3724.6,
+  "total_tok_s": 123012.13,
+  "output_tok_s_per_chip": 465.58,
+  "output_tok_s_per_user": 73.73,
+  "ttft_ms": {
+    "p50": 919.06,
+    "p90": 1466.66,
+    "p99": 1496.4,
+    "mean": 908.65,
+    "min": 202.23,
+    "max": 1499.04
+  },
+  "tpot_ms": {
+    "p50": 13.56,
+    "p90": 15.15,
+    "p99": 16.42,
+    "mean": 13.34
+  },
+  "itl_ms": {
+    "p50": 12.42,
+    "p90": 12.74,
+    "p99": 13.25,
+    "mean": 13.34
+  },
+  "e2e_ms": {
+    "p50": 4178.4,
+    "p90": 4639.57,
+    "p99": 4665.23,
+    "mean": 4309.39
+  },
+  "server_prefix_cache_hit_rate": 0.6674,
+  "server_spec_accept_rate": null,
+  "server_metrics_delta": {
+    "vllm:external_prefix_cache_hits_created": 0.0,
+    "vllm:external_prefix_cache_hits_total": 0.0,
+    "vllm:external_prefix_cache_queries_created": 0.0,
+    "vllm:external_prefix_cache_queries_total": 0.0,
+    "vllm:generation_tokens_total": 32768.0,
+    "vllm:kv_cache_usage_perc": 0.0,
+    "vllm:num_preemptions_created": 0.0,
+    "vllm:num_preemptions_total": 0.0,
+    "vllm:prefix_cache_hits_created": 0.0,
+    "vllm:prefix_cache_hits_total": 700416.0,
+    "vllm:prefix_cache_queries_created": 0.0,
+    "vllm:prefix_cache_queries_total": 1049458.0,
+    "vllm:prompt_tokens_total": 1049458.0,
+    "vllm:request_num_preemptions_bucket": 1024.0,
+    "vllm:request_num_preemptions_count": 128.0,
+    "vllm:request_num_preemptions_created": 0.0,
+    "vllm:request_num_preemptions_sum": 0.0
+  },
+  "sample_outputs": [
+    " prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill",
+    " prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill"
+  ],
+  "errors": []
+}

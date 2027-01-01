@@ -1,0 +1,79 @@
+{
+  "label": "vllm_fp8_8x_tp2_512k_fp8kv:isl1k_osl512_c64",
+  "engine": "vllm-torchtpu",
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "num_chips": 8,
+  "api_mode": "completions",
+  "input_tokens_target": 1024,
+  "input_tokens_actual_mean": 1029.8,
+  "output_tokens_target": 512,
+  "output_tokens_actual_mean": 512,
+  "prefix_tokens": 0,
+  "prefix_ratio": 0.0,
+  "hit_request_rate": 0.0,
+  "num_prefix_groups": 0,
+  "ignore_eos": true,
+  "concurrency": 64,
+  "num_requests": 192,
+  "completed_requests": 192,
+  "failed_requests": 0,
+  "wall_time_s": 14.504,
+  "req_per_s": 13.238,
+  "input_tok_s": 13632.98,
+  "output_tok_s": 6777.91,
+  "total_tok_s": 20410.89,
+  "output_tok_s_per_chip": 847.24,
+  "output_tok_s_per_user": 114.32,
+  "ttft_ms": {
+    "p50": 277.37,
+    "p90": 316.39,
+    "p99": 318.91,
+    "mean": 262.69,
+    "min": 70.22,
+    "max": 319.75
+  },
+  "tpot_ms": {
+    "p50": 8.75,
+    "p90": 9.14,
+    "p99": 9.29,
+    "mean": 8.83
+  },
+  "itl_ms": {
+    "p50": 8.77,
+    "p90": 8.96,
+    "p99": 9.32,
+    "mean": 8.83
+  },
+  "e2e_ms": {
+    "p50": 4754.71,
+    "p90": 4820.37,
+    "p99": 4859.69,
+    "mean": 4774.11
+  },
+  "server_prefix_cache_hit_rate": 0.0,
+  "server_spec_accept_rate": null,
+  "server_metrics_delta": {
+    "vllm:external_prefix_cache_hits_created": 0.0,
+    "vllm:external_prefix_cache_hits_total": 0.0,
+    "vllm:external_prefix_cache_queries_created": 0.0,
+    "vllm:external_prefix_cache_queries_total": 0.0,
+    "vllm:generation_tokens_total": 98304.0,
+    "vllm:kv_cache_usage_perc": 0.0,
+    "vllm:num_preemptions_created": 0.0,
+    "vllm:num_preemptions_total": 0.0,
+    "vllm:prefix_cache_hits_created": 0.0,
+    "vllm:prefix_cache_hits_total": 0.0,
+    "vllm:prefix_cache_queries_created": 0.0,
+    "vllm:prefix_cache_queries_total": 197727.0,
+    "vllm:prompt_tokens_total": 197727.0,
+    "vllm:request_num_preemptions_bucket": 1536.0,
+    "vllm:request_num_preemptions_count": 192.0,
+    "vllm:request_num_preemptions_created": 0.0,
+    "vllm:request_num_preemptions_sum": 0.0
+  },
+  "sample_outputs": [
+    " radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix radix r",
+    " stream compute stream compute stream compute stream compute stream compute stream compute stream compute stream compute stream compute stream compute stream compute stream compute stream compute stre"
+  ],
+  "errors": []
+}

@@ -1,0 +1,65 @@
+{
+  "label": "sglang_fp8_8x_tp2_512k:isl1k_osl512_c1",
+  "engine": "sglang-torchtpu",
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "num_chips": 8,
+  "api_mode": "completions",
+  "input_tokens_target": 1024,
+  "input_tokens_actual_mean": 1029.8,
+  "output_tokens_target": 512,
+  "output_tokens_actual_mean": 512,
+  "prefix_tokens": 0,
+  "prefix_ratio": 0.0,
+  "hit_request_rate": 0.0,
+  "num_prefix_groups": 0,
+  "ignore_eos": true,
+  "concurrency": 1,
+  "num_requests": 8,
+  "completed_requests": 8,
+  "failed_requests": 0,
+  "wall_time_s": 33.687,
+  "req_per_s": 0.237,
+  "input_tok_s": 244.54,
+  "output_tok_s": 121.59,
+  "total_tok_s": 366.13,
+  "output_tok_s_per_chip": 15.2,
+  "output_tok_s_per_user": 123.73,
+  "ttft_ms": {
+    "p50": 80.07,
+    "p90": 80.77,
+    "p99": 81.02,
+    "mean": 80.01,
+    "min": 78.84,
+    "max": 81.05
+  },
+  "tpot_ms": {
+    "p50": 8.08,
+    "p90": 8.09,
+    "p99": 8.09,
+    "mean": 8.08
+  },
+  "itl_ms": {
+    "p50": 8.08,
+    "p90": 8.17,
+    "p99": 8.39,
+    "mean": 8.08
+  },
+  "e2e_ms": {
+    "p50": 4210.46,
+    "p90": 4213.7,
+    "p99": 4214.7,
+    "mean": 4210.77
+  },
+  "server_prefix_cache_hit_rate": null,
+  "server_spec_accept_rate": null,
+  "server_metrics_delta": {
+    "sglang:cache_hit_rate": 0.0,
+    "sglang:generation_tokens_total": 4096.0,
+    "sglang:prompt_tokens_total": 8238.0
+  },
+  "sample_outputs": [
+    " prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill prefill",
+    " prefetch token cluster prefetch token cluster prefetch token cluster prefetch token cluster prefetch token cluster prefetch token cluster prefetch token cluster prefetch token cluster prefetch token "
+  ],
+  "errors": []
+}

@@ -1,0 +1,78 @@
+{
+  "label": "vllm_fp8_2x_tp8_1m_bkv1024:isl512k_osl256_c1_cold",
+  "engine": "vllm-torchtpu",
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "num_chips": 8,
+  "api_mode": "completions",
+  "input_tokens_target": 524288,
+  "input_tokens_actual_mean": 524294,
+  "output_tokens_target": 256,
+  "output_tokens_actual_mean": 256,
+  "prefix_tokens": 0,
+  "prefix_ratio": 0.0,
+  "hit_request_rate": 0.0,
+  "num_prefix_groups": 0,
+  "ignore_eos": true,
+  "concurrency": 1,
+  "num_requests": 1,
+  "completed_requests": 1,
+  "failed_requests": 0,
+  "wall_time_s": 29.776,
+  "req_per_s": 0.034,
+  "input_tok_s": 17608.07,
+  "output_tok_s": 8.6,
+  "total_tok_s": 17616.67,
+  "output_tok_s_per_chip": 1.07,
+  "output_tok_s_per_user": 109.36,
+  "ttft_ms": {
+    "p50": 27443.79,
+    "p90": 27443.79,
+    "p99": 27443.79,
+    "mean": 27443.79,
+    "min": 27443.79,
+    "max": 27443.79
+  },
+  "tpot_ms": {
+    "p50": 9.14,
+    "p90": 9.14,
+    "p99": 9.14,
+    "mean": 9.14
+  },
+  "itl_ms": {
+    "p50": 9.74,
+    "p90": 9.84,
+    "p99": 9.99,
+    "mean": 9.67
+  },
+  "e2e_ms": {
+    "p50": 29775.57,
+    "p90": 29775.57,
+    "p99": 29775.57,
+    "mean": 29775.57
+  },
+  "server_prefix_cache_hit_rate": 0.0,
+  "server_spec_accept_rate": null,
+  "server_metrics_delta": {
+    "vllm:kv_cache_usage_perc": 0.0,
+    "vllm:prefix_cache_queries_total": 524294.0,
+    "vllm:prefix_cache_queries_created": 0.0,
+    "vllm:prefix_cache_hits_total": 0.0,
+    "vllm:prefix_cache_hits_created": 0.0,
+    "vllm:external_prefix_cache_queries_total": 0.0,
+    "vllm:external_prefix_cache_queries_created": 0.0,
+    "vllm:external_prefix_cache_hits_total": 0.0,
+    "vllm:external_prefix_cache_hits_created": 0.0,
+    "vllm:num_preemptions_total": 0.0,
+    "vllm:num_preemptions_created": 0.0,
+    "vllm:prompt_tokens_total": 524294.0,
+    "vllm:generation_tokens_total": 256.0,
+    "vllm:request_num_preemptions_bucket": 8.0,
+    "vllm:request_num_preemptions_count": 1.0,
+    "vllm:request_num_preemptions_sum": 0.0,
+    "vllm:request_num_preemptions_created": 0.0
+  },
+  "sample_outputs": [
+    " prefill throughput key throughput key throughput key throughput key throughput key throughput key throughput key throughput key throughput key throughput key throughput key throughput key throughput "
+  ],
+  "errors": []
+}

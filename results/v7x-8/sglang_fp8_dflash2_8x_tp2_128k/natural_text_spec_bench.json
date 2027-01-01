@@ -1,0 +1,95 @@
+[
+  {
+    "concurrency": 1,
+    "num_requests": 8,
+    "completed": 8,
+    "errors": 0,
+    "wall_s": 10.776,
+    "total_output_tokens": 4096,
+    "output_tok_per_s": 380.09,
+    "per_user_tok_per_s": 387.05,
+    "ttft_p50_ms": 25.88,
+    "tpot_mean_ms": 2.58,
+    "tpot_p50_ms": 2.88,
+    "sglang_metric_deltas": {
+      "sglang:generation_tokens_histogram_count": 8.0,
+      "sglang:generation_tokens_histogram_sum": 4096.0,
+      "sglang:generation_tokens_total": 4096.0,
+      "sglang:spec_verify_calls_total": 1311.0
+    },
+    "sglang_spec_gauges": {
+      "sglang:generation_tokens_histogram_bucket": 13.4062,
+      "sglang:startup_cuda_graph_time_seconds": 0.0079,
+      "sglang:graph_memory_usage_gb": 0.0,
+      "sglang:num_used_tokens": 128.0,
+      "sglang:spec_accept_length": 4.1347,
+      "sglang:spec_accept_rate": 0.209,
+      "sglang:spec_cap_length": 0.0,
+      "sglang:spec_block_accept_length": 0.0,
+      "sglang:spec_num_steps": 1.0,
+      "sglang:spec_num_draft_tokens": 16.0
+    }
+  },
+  {
+    "concurrency": 8,
+    "num_requests": 24,
+    "completed": 24,
+    "errors": 0,
+    "wall_s": 4.81,
+    "total_output_tokens": 12288,
+    "output_tok_per_s": 2554.43,
+    "per_user_tok_per_s": 385.24,
+    "ttft_p50_ms": 26.06,
+    "tpot_mean_ms": 2.6,
+    "tpot_p50_ms": 2.88,
+    "sglang_metric_deltas": {
+      "sglang:generation_tokens_histogram_count": 24.0,
+      "sglang:generation_tokens_histogram_sum": 12288.0,
+      "sglang:generation_tokens_total": 12288.0,
+      "sglang:spec_verify_calls_total": 3938.0
+    },
+    "sglang_spec_gauges": {
+      "sglang:generation_tokens_histogram_bucket": 16.1562,
+      "sglang:startup_cuda_graph_time_seconds": 0.0079,
+      "sglang:graph_memory_usage_gb": 0.0,
+      "sglang:num_used_tokens": 0.0,
+      "sglang:spec_accept_length": 3.175,
+      "sglang:spec_accept_rate": 0.145,
+      "sglang:spec_cap_length": 0.0,
+      "sglang:spec_block_accept_length": 0.0,
+      "sglang:spec_num_steps": 1.0,
+      "sglang:spec_num_draft_tokens": 16.0
+    }
+  },
+  {
+    "concurrency": 64,
+    "num_requests": 128,
+    "completed": 128,
+    "errors": 0,
+    "wall_s": 6.422,
+    "total_output_tokens": 65536,
+    "output_tok_per_s": 10204.84,
+    "per_user_tok_per_s": 203.45,
+    "ttft_p50_ms": 72.51,
+    "tpot_mean_ms": 4.92,
+    "tpot_p50_ms": 5.43,
+    "sglang_metric_deltas": {
+      "sglang:generation_tokens_histogram_count": 128.0,
+      "sglang:generation_tokens_histogram_sum": 65536.0,
+      "sglang:generation_tokens_total": 65536.0,
+      "sglang:spec_verify_calls_total": 21741.0
+    },
+    "sglang_spec_gauges": {
+      "sglang:generation_tokens_histogram_bucket": 30.8229,
+      "sglang:startup_cuda_graph_time_seconds": 0.0079,
+      "sglang:graph_memory_usage_gb": 0.0,
+      "sglang:num_used_tokens": 0.0,
+      "sglang:spec_accept_length": 2.4766,
+      "sglang:spec_accept_rate": 0.0984,
+      "sglang:spec_cap_length": 0.0,
+      "sglang:spec_block_accept_length": 0.0,
+      "sglang:spec_num_steps": 1.0,
+      "sglang:spec_num_draft_tokens": 16.0
+    }
+  }
+]

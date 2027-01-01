@@ -1,0 +1,39 @@
+{
+  "id": "7e005db70f3347dab9fd02ffe9acc752",
+  "object": "chat.completion",
+  "created": 1798804135,
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": " to=selfWe need to explain in 2 crisp sentences why SWA + full attention hybrids scale efficiently to long contexts on Cloud TPUs.\n\nWe need to understand what SWA + full attention hybrids are. SWA = Sliding Window Attention. Full attention hybrids: presumably models that combine sliding window attention layers with some full attention layers. Like Gemma 2? Gemma 2 uses interleaving local sliding window attention and global attention. Also Mistral? Also maybe... Need to explain why scale efficiently to long contexts on Cloud TPUs.\n\nCloud TPUs: Tensor Processing Units. Google Cloud TPUs. They have high memory bandwidth?",
+        "reasoning_content": null
+      },
+      "logprobs": null,
+      "finish_reason": "length",
+      "matched_stop": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 175,
+    "total_tokens": 303,
+    "completion_tokens": 128,
+    "prompt_tokens_details": null,
+    "reasoning_tokens": 0,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "metadata": {
+    "weight_version": "default",
+    "weight_versions": [
+      {
+        "version": "default",
+        "start": 0,
+        "end": 128
+      }
+    ]
+  }
+}

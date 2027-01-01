@@ -1,0 +1,39 @@
+{
+  "id": "chatcmpl-83af5c251b15a59c",
+  "object": "chat.completion",
+  "created": 1798778200,
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": " to=selfWe need to explain in 2 crisp sentences why Cloud TPUs use systolic arrays.\n\nWe need to produce exactly 2 sentences? Probably 2 crisp sentences. Must be careful: 2 sentences. Probably need to ensure punctuation counts. Avoid abbreviations that might be counted as sentence? Safer to have two periods at end of each sentence. No extra periods in abbreviations like e.g. Avoid.\n\nWe need to explain why Cloud TPUs use systolic arrays.\n\nWhat is reason? Systolic arrays are highly efficient for dense matrix multiplication, which dominates deep learning workloads. They allow data reuse, high throughput, low memory bandwidth, pip",
+        "refusal": null,
+        "audio": null,
+        "function_call": null,
+        "reasoning": null
+      },
+      "logprobs": null,
+      "finish_reason": "length",
+      "stop_reason": null,
+      "token_ids": null,
+      "routed_experts": null,
+      "weight_versions": null
+    }
+  ],
+  "service_tier": null,
+  "system_fingerprint": "vllm-0.34.0-tp2-c7d0c96f",
+  "usage": {
+    "prompt_tokens": 166,
+    "total_tokens": 294,
+    "completion_tokens": 128,
+    "completion_tokens_details": null
+  },
+  "prompt_logprobs": null,
+  "prompt_token_ids": null,
+  "prompt_text": null,
+  "kv_transfer_params": null,
+  "ec_transfer_params": null,
+  "metrics": null
+}

@@ -1,0 +1,79 @@
+{
+  "label": "vllm_fp8_8x_tp2_512k_bkv1024:pc_isl32k_p28k_hr100_c32",
+  "engine": "vllm-torchtpu",
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "num_chips": 8,
+  "api_mode": "completions",
+  "input_tokens_target": 32768,
+  "input_tokens_actual_mean": 32774.9,
+  "output_tokens_target": 256,
+  "output_tokens_actual_mean": 256,
+  "prefix_tokens": 28672,
+  "prefix_ratio": 0.875,
+  "hit_request_rate": 1.0,
+  "num_prefix_groups": 1,
+  "ignore_eos": true,
+  "concurrency": 32,
+  "num_requests": 64,
+  "completed_requests": 64,
+  "failed_requests": 0,
+  "wall_time_s": 7.841,
+  "req_per_s": 8.163,
+  "input_tok_s": 267530.05,
+  "output_tok_s": 2089.64,
+  "total_tok_s": 269619.69,
+  "output_tok_s_per_chip": 261.2,
+  "output_tok_s_per_user": 124.88,
+  "ttft_ms": {
+    "p50": 1249.03,
+    "p90": 2792.41,
+    "p99": 2799.73,
+    "mean": 1512.85,
+    "min": 348.27,
+    "max": 2800.69
+  },
+  "tpot_ms": {
+    "p50": 8.01,
+    "p90": 10.41,
+    "p99": 12.92,
+    "mean": 8.85
+  },
+  "itl_ms": {
+    "p50": 7.95,
+    "p90": 8.14,
+    "p99": 9.33,
+    "mean": 8.88
+  },
+  "e2e_ms": {
+    "p50": 3438.63,
+    "p90": 4808.25,
+    "p99": 4835.87,
+    "mean": 3769.14
+  },
+  "server_prefix_cache_hit_rate": 0.6834,
+  "server_spec_accept_rate": null,
+  "server_metrics_delta": {
+    "vllm:external_prefix_cache_hits_created": 0.0,
+    "vllm:external_prefix_cache_hits_total": 0.0,
+    "vllm:external_prefix_cache_queries_created": 0.0,
+    "vllm:external_prefix_cache_queries_total": 0.0,
+    "vllm:generation_tokens_total": 16384.0,
+    "vllm:kv_cache_usage_perc": 0.0,
+    "vllm:num_preemptions_created": 0.0,
+    "vllm:num_preemptions_total": 0.0,
+    "vllm:prefix_cache_hits_created": 0.0,
+    "vllm:prefix_cache_hits_total": 1433600.0,
+    "vllm:prefix_cache_queries_created": 0.0,
+    "vllm:prefix_cache_queries_total": 2097594.0,
+    "vllm:prompt_tokens_total": 2097594.0,
+    "vllm:request_num_preemptions_bucket": 512.0,
+    "vllm:request_num_preemptions_count": 64.0,
+    "vllm:request_num_preemptions_created": 0.0,
+    "vllm:request_num_preemptions_sum": 0.0
+  },
+  "sample_outputs": [
+    " prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch p",
+    " prefetch unroll query memory worker variance baseline bandwidth suffix variance precision barrier profile padding embedding value kernel signal window module state recurrence partition scheduler part"
+  ],
+  "errors": []
+}

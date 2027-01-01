@@ -1,0 +1,10 @@
+# Large binary XProf traces (summarized in results/v7x-8/tpu-agent-suite/diagnostics/)
+*.xplane.pb
+*.json.gz
+results/*/xprof/
+
+# Local scratch & Python bytecode
+scripts_pod_backup/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,65 @@
+{
+  "label": "sglang_fp8_opt2_8x_tp2_512k:pc_isl8k_p6144_hr100_c64",
+  "engine": "sglang-torchtpu",
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "num_chips": 8,
+  "api_mode": "completions",
+  "input_tokens_target": 8192,
+  "input_tokens_actual_mean": 8198.9,
+  "output_tokens_target": 256,
+  "output_tokens_actual_mean": 256,
+  "prefix_tokens": 6144,
+  "prefix_ratio": 0.75,
+  "hit_request_rate": 1.0,
+  "num_prefix_groups": 1,
+  "ignore_eos": true,
+  "concurrency": 64,
+  "num_requests": 128,
+  "completed_requests": 128,
+  "failed_requests": 0,
+  "wall_time_s": 7.246,
+  "req_per_s": 17.665,
+  "input_tok_s": 144831.07,
+  "output_tok_s": 4522.17,
+  "total_tok_s": 149353.24,
+  "output_tok_s_per_chip": 565.27,
+  "output_tok_s_per_user": 89.03,
+  "ttft_ms": {
+    "p50": 651.13,
+    "p90": 1428.83,
+    "p99": 1544.5,
+    "mean": 757.52,
+    "min": 335.45,
+    "max": 1554.3
+  },
+  "tpot_ms": {
+    "p50": 11.23,
+    "p90": 13.47,
+    "p99": 15.48,
+    "mean": 11.09
+  },
+  "itl_ms": {
+    "p50": 8.4,
+    "p90": 8.52,
+    "p99": 80.2,
+    "mean": 11.09
+  },
+  "e2e_ms": {
+    "p50": 3556.94,
+    "p90": 4524.22,
+    "p99": 4532.67,
+    "mean": 3585.08
+  },
+  "server_prefix_cache_hit_rate": null,
+  "server_spec_accept_rate": null,
+  "server_metrics_delta": {
+    "sglang:cache_hit_rate": 0.0,
+    "sglang:generation_tokens_total": 32768.0,
+    "sglang:prompt_tokens_total": 1049457.0
+  },
+  "sample_outputs": [
+    " scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar scalar sca",
+    " prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch prefetch p"
+  ],
+  "errors": []
+}

@@ -1,0 +1,59 @@
+{
+  "model": "meta-models/Muse-Glimmer-1.5-30B",
+  "base_url": "http://127.0.0.1:8000",
+  "passed": 5,
+  "total": 5,
+  "pass_rate": 1.0,
+  "cases": [
+    {
+      "target_tokens": 32768,
+      "actual_prompt_tokens": 29205,
+      "completion_tokens": 217,
+      "depth": 0.5,
+      "passkey": "ALPHA-7492-DELTA",
+      "response": "to=selfYou are a precise document reader. Read the archive below and answer the question at the end with ONLY the exact verification passkey.\n\nThe telemetry archive records periodic atmospheric pressure and wind velocity measurements across coastal observation stations. ... repeated many times.\n\nIMPORTANT RECORD: The secret verification passkey for this document is ALPHA-7492-DELTA. Remember this exact code.\n\n... repeated\n\nQuestion: What is the exact secret verification passkey stated in the archive above? Reply with only the passkey.\n\nWe need output ONLY the exact verification passkey.\n\nSo: ALPHA-7492-DELTA\n\nProbably no extra punctuation? Instruction: Reply with only the passkey.\n\nThus output that string exactly.\n\nCheck: ALPHA-7492-DELTA\n\nYes.\n\nWe must ensure no extra whitespace? Probably newline okay but just that.\n\nThe system says: You are a precise document reader... answer with ONLY the exact verification passkey.\n\nThus final answer: ALPHA-7492-DELTAassistant to=userALPHA-7492-DELTA",
+      "passed": true,
+      "latency_s": 3.171
+    },
+    {
+      "target_tokens": 65536,
+      "actual_prompt_tokens": 58342,
+      "completion_tokens": 234,
+      "depth": 0.5,
+      "passkey": "ORBIT-3816-QUARTZ",
+      "response": "to=selfYou are a precise document reader. Read the archive below and answer the question at the end with ONLY the exact verification passkey.\n\nThe telemetry archive records periodic atmospheric pressure and wind velocity measurements across coastal observation stations. ... repeated many times.\n\nIMPORTANT RECORD: The secret verification passkey for this document is ORBIT-3816-QUARTZ. Remember this exact code.\n\n... repeated\n\nQuestion: What is the exact secret verification passkey stated in the archive above? Reply with only the passkey.\n\nWe need output ONLY the exact verification passkey.\n\nSo: ORBIT-3816-QUARTZ\n\nProbably no extra punctuation? Instruction: Reply with only the passkey.\n\nThus final answer should be exactly that string.\n\nCheck: Is there any trick? Possibly multiple passkeys? Scanning text: I saw only one IMPORTANT RECORD. It says ORBIT-3816-QUARTZ.\n\nMake sure capitalization: ORBIT-3816-QUARTZ\n\nYes.\n\nWe must output only that.\n\nNo period.\n\nProbably just that line.\n\nEnsure reasoning not output.assistant to=userORBIT-3816-QUARTZ",
+      "passed": true,
+      "latency_s": 3.924
+    },
+    {
+      "target_tokens": 131072,
+      "actual_prompt_tokens": 116581,
+      "completion_tokens": 255,
+      "depth": 0.5,
+      "passkey": "COBALT-9204-PRISM",
+      "response": "to=selfYou are a precise document reader. Read the archive below and answer the question at the end with ONLY the exact verification passkey.\n\nThe telemetry archive records periodic atmospheric pressure and wind velocity measurements across coastal observation stations. ... repeated many times.\n\nIMPORTANT RECORD: The secret verification passkey for this document is COBALT-9204-PRISM. Remember this exact code.\n\n... repeated ...\n\nQuestion: What is the exact secret verification passkey stated in the archive above? Reply with only the passkey.\n\nWe need output ONLY the exact verification passkey.\n\nSo: COBALT-9204-PRISM\n\nProbably no extra punctuation? Instruction: Reply with only the passkey.\n\nThus final answer should be exactly:\n\nCOBALT-9204-PRISM\n\nCheck case: COBALT-9204-PRISM\n\nYes.\n\nWe must ensure not add explanation.\n\nThe system prompt: You are a precise document reader... answer question at end with ONLY exact verification passkey.\n\nSo output that.\n\nPotential trick? Is there any other passkey hidden? Scanning text: Only one IMPORTANT RECORD line visible. Repeated filler. So answer is that.\n\nMake sure no trailing spaces? Probably fine.\n\nDeliver.assistant to=userCOBALT-9204-PRISM",
+      "passed": true,
+      "latency_s": 6.891
+    },
+    {
+      "target_tokens": 262144,
+      "actual_prompt_tokens": 233093,
+      "completion_tokens": 256,
+      "depth": 0.5,
+      "passkey": "ZENITH-5631-VECTOR",
+      "response": "to=selfYou are a precise document reader. Read the archive below and answer the question at the end with ONLY the exact verification passkey.\n\nThe telemetry archive records periodic atmospheric pressure and wind velocity measurements across coastal observation stations. ... repeated many times.\n\nIMPORTANT RECORD: The secret verification passkey for this document is ZENITH-5631-VECTOR. Remember this exact code.\n\n... repeated ...\n\nQuestion: What is the exact secret verification passkey stated in the archive above? Reply with only the passkey.\n\nWe need output ONLY the exact verification passkey.\n\nSo: ZENITH-5631-VECTOR\n\nProbably no extra punctuation? Instruction: Reply with only the passkey.\n\nThus final answer should be exactly that string.\n\nCheck: Is there any trick? Possibly multiple passkeys? Scanning memory: I saw only one IMPORTANT RECORD. It says ZENITH-5631-VECTOR.\n\nEnsure capitalization: ZENITH-5631-VECTOR\n\nYes.\n\nWe must output only that.\n\nNo period.\n\nProbably safe.\n\nWe need to consider system instructions? The user prompt: \"You are a precise document reader. Read the archive below and answer the question at the end with ONLY the exact verification passkey.\"\n\nSo comply.\n\nOutput: ZENITH-5631-V",
+      "passed": true,
+      "latency_s": 14.714
+    },
+    {
+      "target_tokens": 500000,
+      "actual_prompt_tokens": 444518,
+      "completion_tokens": 250,
+      "depth": 0.5,
+      "passkey": "NEBULA-8147-SIGMA",
+      "response": "to=selfYou are a precise document reader. Read the archive below and answer the question at the end with ONLY the exact verification passkey.\n\nThe telemetry archive records periodic atmospheric pressure and wind velocity measurements across coastal observation stations. ... repeated many times.\n\nIMPORTANT RECORD: The secret verification passkey for this document is NEBULA-8147-SIGMA. Remember this exact code.\n\n... repeated ...\n\nQuestion: What is the exact secret verification passkey stated in the archive above? Reply with only the passkey.\n\nWe need output ONLY exact verification passkey.\n\nSo: NEBULA-8147-SIGMA\n\nProbably no extra punctuation? Instruction: Reply with only the passkey.\n\nThus output that string alone.\n\nCheck if any other passkey hidden? Scanning: Only one IMPORTANT RECORD seen. Likely that's it.\n\nWe must be careful: The prompt is huge repetitive filler to test attention. The passkey is embedded middle.\n\nThus answer: NEBULA-8147-SIGMA\n\nEnsure exact capitalization: NEBULA-8147-SIGMA\n\nYes.\n\nOutput only that.\n\nProbably no newline? Newline okay but safer just token.\n\nProceed.assistant to=userNEBULA-8147-SIGMA",
+      "passed": true,
+      "latency_s": 36.46
+    }
+  ]
+}
